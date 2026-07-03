@@ -1,0 +1,157 @@
+{
+  ".claude/settings.json": {
+    "mtime": 1783074214.9286888,
+    "ast_hash": "dc580fca35a0e98ed20777ede5e545a1",
+    "semantic_hash": "dc580fca35a0e98ed20777ede5e545a1"
+  },
+  "App.tsx": {
+    "mtime": 1783079020.6152534,
+    "ast_hash": "2fa0ce859263f579bac96643b4fe2326",
+    "semantic_hash": "2fa0ce859263f579bac96643b4fe2326"
+  },
+  "app.json": {
+    "mtime": 1783079631.8275743,
+    "ast_hash": "a3e50e834ac51183bc8405c582bec779",
+    "semantic_hash": "a3e50e834ac51183bc8405c582bec779"
+  },
+  "eas.json": {
+    "mtime": 1783079637.3600972,
+    "ast_hash": "eb060d7cb8178951cb7c47f40c75242b",
+    "semantic_hash": "eb060d7cb8178951cb7c47f40c75242b"
+  },
+  "index.ts": {
+    "mtime": 1783074100.7068284,
+    "ast_hash": "33caa6d28d87fc7e637c033d0d7124b1",
+    "semantic_hash": "33caa6d28d87fc7e637c033d0d7124b1"
+  },
+  "package.json": {
+    "mtime": 1783079716.811788,
+    "ast_hash": "26ae3fc51f66e12425d0cfb8d7387e83",
+    "semantic_hash": "26ae3fc51f66e12425d0cfb8d7387e83"
+  },
+  "src/api/http.ts": {
+    "mtime": 1783074341.7210593,
+    "ast_hash": "d947737775352a365eef7605ac5a71f6",
+    "semantic_hash": "d947737775352a365eef7605ac5a71f6"
+  },
+  "src/api/mangadex.ts": {
+    "mtime": 1783074369.782994,
+    "ast_hash": "ee29c29134a0280bc9fc5c27de290db6",
+    "semantic_hash": "ee29c29134a0280bc9fc5c27de290db6"
+  },
+  "src/api/sources.ts": {
+    "mtime": 1783074378.0523608,
+    "ast_hash": "f484202f2518b745dfe26b1ce46c71a3",
+    "semantic_hash": "f484202f2518b745dfe26b1ce46c71a3"
+  },
+  "src/api/types.ts": {
+    "mtime": 1783074328.3390331,
+    "ast_hash": "f127150ca865ae5a0b3e29514f59d176",
+    "semantic_hash": "f127150ca865ae5a0b3e29514f59d176"
+  },
+  "src/components/pdfViewerHtml.ts": {
+    "mtime": 1783077834.2692978,
+    "ast_hash": "60509faecf19768504448e27ce747a74",
+    "semantic_hash": "60509faecf19768504448e27ce747a74"
+  },
+  "src/download/downloadChapter.ts": {
+    "mtime": 1783077147.5090604,
+    "ast_hash": "d6a75a9346ff4f323b328bbcb71e34e1",
+    "semantic_hash": "d6a75a9346ff4f323b328bbcb71e34e1"
+  },
+  "src/library/library.ts": {
+    "mtime": 1783078996.9493413,
+    "ast_hash": "30a039b68d9e64918bec7f399704c667",
+    "semantic_hash": "30a039b68d9e64918bec7f399704c667"
+  },
+  "src/navigation.ts": {
+    "mtime": 1783079006.4579177,
+    "ast_hash": "bb981c168c569507f833dbec84cedd1f",
+    "semantic_hash": "bb981c168c569507f833dbec84cedd1f"
+  },
+  "src/pdf/buildPdf.ts": {
+    "mtime": 1783077417.7713792,
+    "ast_hash": "a2f6a14d3edb546c99226a30d7da029b",
+    "semantic_hash": "a2f6a14d3edb546c99226a30d7da029b"
+  },
+  "src/screens/LibraryScreen.tsx": {
+    "mtime": 1783079054.0739784,
+    "ast_hash": "228722410b01a66e239645be523f65f4",
+    "semantic_hash": "228722410b01a66e239645be523f65f4"
+  },
+  "src/screens/MangaShelfScreen.tsx": {
+    "mtime": 1783079078.4458983,
+    "ast_hash": "2616d9f8ad809ec6283398a67e3c6ad0",
+    "semantic_hash": "2616d9f8ad809ec6283398a67e3c6ad0"
+  },
+  "src/screens/SearchScreen.tsx": {
+    "mtime": 1783079642.1847382,
+    "ast_hash": "1938e6228566339760ff19886e51b010",
+    "semantic_hash": "1938e6228566339760ff19886e51b010"
+  },
+  "src/screens/TitleScreen.tsx": {
+    "mtime": 1783079034.9469934,
+    "ast_hash": "5dcec2f336c2bba33d9e04674e65afe4",
+    "semantic_hash": "5dcec2f336c2bba33d9e04674e65afe4"
+  },
+  "src/screens/ViewerScreen.tsx": {
+    "mtime": 1783079104.5295022,
+    "ast_hash": "3a03b6a851506e59c83b3881976dc948",
+    "semantic_hash": "3a03b6a851506e59c83b3881976dc948"
+  },
+  "src/theme.ts": {
+    "mtime": 1783074460.9994683,
+    "ast_hash": "55ebc022dd8c86ba7d97fe8220445927",
+    "semantic_hash": "55ebc022dd8c86ba7d97fe8220445927"
+  },
+  "tsconfig.json": {
+    "mtime": 1783074100.6818216,
+    "ast_hash": "a5df9ddad82c56de332cbb7d00dd294b",
+    "semantic_hash": "a5df9ddad82c56de332cbb7d00dd294b"
+  },
+  "AGENTS.md": {
+    "mtime": 1783074214.926689,
+    "ast_hash": "963888ec05f17b13375386f058dd621e",
+    "semantic_hash": "963888ec05f17b13375386f058dd621e"
+  },
+  "CLAUDE.md": {
+    "mtime": 1783074214.9276888,
+    "ast_hash": "5c27369b226fcf2be8a6cfe52224e767",
+    "semantic_hash": "5c27369b226fcf2be8a6cfe52224e767"
+  },
+  "README.md": {
+    "mtime": 1783074710.5991302,
+    "ast_hash": "fa191b1483207de71bf59537c2d30748",
+    "semantic_hash": "fa191b1483207de71bf59537c2d30748"
+  },
+  "assets/android-icon-background.png": {
+    "mtime": 1783074100.6848228,
+    "ast_hash": "2d65569cc0e2afdcea0af9f9902d4173",
+    "semantic_hash": "2d65569cc0e2afdcea0af9f9902d4173"
+  },
+  "assets/android-icon-foreground.png": {
+    "mtime": 1783074100.6888354,
+    "ast_hash": "72e71a9c846c6aa4ae32476641a00e18",
+    "semantic_hash": "72e71a9c846c6aa4ae32476641a00e18"
+  },
+  "assets/android-icon-monochrome.png": {
+    "mtime": 1783074100.6918333,
+    "ast_hash": "1e097dab989759fc0b69440092ca22cd",
+    "semantic_hash": "1e097dab989759fc0b69440092ca22cd"
+  },
+  "assets/favicon.png": {
+    "mtime": 1783074100.6928315,
+    "ast_hash": "d9f444efbdfbe7931aa93beada07318a",
+    "semantic_hash": "d9f444efbdfbe7931aa93beada07318a"
+  },
+  "assets/icon.png": {
+    "mtime": 1783074100.701838,
+    "ast_hash": "cb975bba2216ce10a60e6c0ffe9941a2",
+    "semantic_hash": "cb975bba2216ce10a60e6c0ffe9941a2"
+  },
+  "assets/splash-icon.png": {
+    "mtime": 1783074100.7048228,
+    "ast_hash": "97dae5a0e62ad8551d8a31897b425e63",
+    "semantic_hash": "97dae5a0e62ad8551d8a31897b425e63"
+  }
+}
